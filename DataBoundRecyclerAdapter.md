@@ -1,4 +1,6 @@
-**Sample for Implementation DataBoundRecyclerAdapter**
+* [TweetListViewModel](https://github.com/kaloglu/libraries/wiki/BindableViewModel)
+
+Sample for Implementation DataBoundRecyclerAdapter
 ```kotlin
 class TimelineAdapter : DataBoundRecyclerAdapter<TweetWithUser>() {
 
@@ -8,7 +10,7 @@ class TimelineAdapter : DataBoundRecyclerAdapter<TweetWithUser>() {
 }
 ```
 
-**Simple Databinding xml for RecyclerView usage**
+Simple Databinding xml for RecyclerView usage
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -47,7 +49,7 @@ class TimelineAdapter : DataBoundRecyclerAdapter<TweetWithUser>() {
 </layout>
 ```
 
-**Sample for tweets_layout**
+Sample layot for recycler view item
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <layout xmlns:android="http://schemas.android.com/apk/res/android">
