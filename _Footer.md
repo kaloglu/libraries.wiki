@@ -1,0 +1,1 @@
+Full sample for databinding4vm : https://github.com/kaloglu/androtweet
