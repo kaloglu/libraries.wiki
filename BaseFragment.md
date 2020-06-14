@@ -1,3 +1,5 @@
+Create an base fragment as a application specific
+ 
 ```kotlin
 abstract class ATBaseFragment<VDB, VM>(resourceLayoutId: Int) : BindingFragment<VDB, VM>(resourceLayoutId)
         where  VDB : ViewDataBinding, VM : BindableViewModel<*, *> {
