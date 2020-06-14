@@ -1,23 +1,28 @@
-I tried to avoiding boilerplate codes. I hope to it helps for quick and simple implemantation with less code. 
-If you find any issues let me know. 
+[![](https://jitpack.io/v/kaloglu/libraries.svg)](https://jitpack.io/#kaloglu/libraries) [![](https://jitci.com/gh/kaloglu/libraries/svg)](https://jitci.com/gh/kaloglu/libraries)
 
-**ktx:1.1.0** = That library very beginner level and it has some useful extensions. 
+This is an experimental project which aims to help developers to build android apps with less boilerplate code.
+
+**You are welcome to open issues or PRs**
+
+**ktx:1.1.0** = Useful extensions, needed in every Android project. 
+* Currently extensions : date, string, simple animations for view, etc.
+* In Progress extensions :  fragment, dialog, adapter and more...
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion'
 ```
-**ui:1.1.0** = Targeted avoiding boilerplate codes with basic BaseFragment and BaseRecyclerAdapter. It has simple implementation rules. 
+**ui:1.1.0** = Provides ready-to-use base classes with default implementations, you can extend recycler items and define their actions easily or just give a layout and let the library handle your dialogs.
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:ui:latestVersion'
 ```
 
-**viewmodel:1.1.0** = (**Experimental**) Targeted to serve solution with consolidate Mvvm and Mvi patterns solutions for stateful viewmodel on these which are abstract class as ViewModelFragment, BaseViewModel, etc...  
+**viewmodel:1.1.0** = (**Experimental**) Provides lifecycle-aware base ViewModel with State management capabilities, You can customize events & states depending on your need. 
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:viewmodel:latestVersion'
 ```
-**databinding4vm:1.1.0** = (**Experimental**) Targeted to serve DataBinding solutions with quick coding and simple implement on these which are [BindingFragment](https://github.com/kaloglu/libraries/wiki/BindingFragment), [BindableViewModel](https://github.com/kaloglu/libraries/wiki/BindableViewModel) and [DataBoundRecyclerAdapter](https://github.com/kaloglu/libraries/wiki/DataBoundRecyclerAdapter) as abstract classes.
+**databinding4vm:1.1.0** = (**Experimental**) Provides DataBinding abilities for other libraries. With combination of these libraries, you can create RecyclerViews with just one line of code, any changes in ViewModel automatically triggers data binding methods
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
