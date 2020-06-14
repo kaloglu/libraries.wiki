@@ -5,8 +5,8 @@ This is an experimental project which aims to help developers to build android a
 **You are welcome to open issues or PRs**
 
 **ktx:1.1.0** = Useful extensions, needed in every Android project. 
-* Currently extensions : date, string, simple animations for view, etc.
-* In Progress extensions :  fragment, dialog, adapter and more...
+* _Currently_ : date, string, simple animations for view, etc.
+* _In Progress_ :  fragment, dialog, adapter and more...
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion'
 ```
@@ -16,13 +16,7 @@ This is an experimental project which aims to help developers to build android a
     implementation 'com.github.kaloglu.libraries:ui:latestVersion'
 ```
 
-**viewmodel:1.1.0** = (**Experimental**) Provides lifecycle-aware base ViewModel with State management capabilities, You can customize events & states depending on your need. 
-```gradle
-    implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
-    implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
-    implementation 'com.github.kaloglu.libraries:viewmodel:latestVersion'
-```
-**databinding4vm:1.1.0** = (**Experimental**) Provides DataBinding abilities for other libraries. With combination of these libraries, you can create RecyclerViews with just one line of code, any changes in ViewModel automatically triggers data binding methods
+**viewmodel:1.1.0** = (**Experimental**) Provides DataBinding abilities for other libraries. With combination of these libraries, you can create RecyclerViews with just one line of code or any changes in ViewModel automatically triggers data binding methods. You can reduce the amount of code you need to write. 
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
