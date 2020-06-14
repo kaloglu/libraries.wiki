@@ -17,7 +17,7 @@ If you find any issues let me know.
     implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:viewmodel:latestVersion'
 ```
-**databinding4vm:1.1.0** = (**Experimental**) Targeted to serve DataBinding solutions with quick coding and simple implement on these which are BindingFragment, BindingViewModel and DataBoundRecyclerAdapter as abstract classes.
+**databinding4vm:1.1.0** = (**Experimental**) Targeted to serve DataBinding solutions with quick coding and simple implement on these which are [BindingFragment](https://github.com/kaloglu/libraries/wiki/BaseFragment), [BindingViewModel](https://github.com/kaloglu/libraries/wiki/BindingViewModel) and [DataBoundRecyclerAdapter](https://github.com/kaloglu/libraries/wiki/DataBoundRecyclerAdapter) as abstract classes.
 ```gradle
     implementation 'com.github.kaloglu.libraries:ktx:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:ui:latestVersion' //required
