@@ -25,7 +25,7 @@ If you find any issues let me know.
     implementation 'com.github.kaloglu.libraries:databinding4vm:latestVersion'
 ```
 
-**Samples**
+**Sample implementations for DataBinding4VM**
 * [BindingFragment](https://github.com/kaloglu/libraries/wiki/BindingFragment)
 * [BindableViewModel](https://github.com/kaloglu/libraries/wiki/BindableViewModel)
 * [DataBoundRecyclerAdapter](https://github.com/kaloglu/libraries/wiki/DataBoundRecyclerAdapter)
