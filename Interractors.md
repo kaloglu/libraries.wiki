@@ -1,4 +1,4 @@
-**Sample fro Implementation UseCase**
+Sample for Implementation UseCase
 ```kotlin
 @ExperimentalCoroutinesApi
 @InternalCoroutinesApi
