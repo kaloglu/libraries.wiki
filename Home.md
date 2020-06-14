@@ -24,5 +24,3 @@ If you find any issues let me know.
     implementation 'com.github.kaloglu.libraries:viewmodel:latestVersion' //required
     implementation 'com.github.kaloglu.libraries:databinding4vm:latestVersion'
 ```
-
-Full sample for databinding4vm : https://github.com/kaloglu/androtweet
