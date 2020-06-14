@@ -1,4 +1,5 @@
-**Sample for Implementation BindableViewModel with MVI Events & States**
+Sample Implementation for BindableViewModel with MVI Events & States
+
 ```kotlin
 @ExperimentalCoroutinesApi
 @InternalCoroutinesApi
