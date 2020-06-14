@@ -1,4 +1,4 @@
-**Sample for fragment scoped States & Events implementation for MVI via sealed class**
+Sample for fragment scoped States & Events(MVI) implementation via sealed class
 ```kotlin
 sealed class LoginState : State {
     object UnAuthenticated : LoginState(), State.Success
