@@ -1,7 +1,7 @@
 Create an base fragment as a application specific
 
 * [TweetListViewModel](https://github.com/kaloglu/libraries/wiki/BindableViewModel)
-* [TimelineAdapter](https://github.com/kaloglu/libraries/wiki/DataBoundRecyclerAdapter)
+* [TimelineAdapter](https://github.com/kaloglu/libraries/wiki/DataBoundListAdapter)
 * [LoginState](https://github.com/kaloglu/libraries/wiki/States-&-Events-for-MVI)
 * [TweetListState](https://github.com/kaloglu/libraries/wiki/States-&-Events-for-MVI)
 
