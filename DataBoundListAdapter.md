@@ -1,8 +1,8 @@
 * [TweetListViewModel](https://github.com/kaloglu/libraries/wiki/BindableViewModel)
 
-Sample for Implementation DataBoundRecyclerAdapter
+Sample for Implementation DataBoundListAdapter
 ```kotlin
-class TimelineAdapter : DataBoundRecyclerAdapter<TweetWithUser>() {
+class TimelineAdapter : DataBoundListAdapter<TweetWithUser>() {
 
     override fun setBindVariable(viewDataBinding: ViewDataBinding, recylerItem: TweetWithUser) {
         viewDataBinding.setVariable(BR.tweetWithUser, recylerItem)
